@@ -1,0 +1,5 @@
+entity:ID,name,:LABEL
+primary,primary,Road_Category
+secondary,secondary,Road_Category
+tertiary,tertiary,Road_Category
+primary_link,primary_link,Road_Category

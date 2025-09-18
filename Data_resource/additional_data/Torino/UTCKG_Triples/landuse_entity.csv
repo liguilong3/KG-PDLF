@@ -1,0 +1,5 @@
+entity:ID,name,:LABEL
+commercial,commercial,Landuse
+residential,residential,Landuse
+education,education,Landuse
+industrial,industrial,Landuse

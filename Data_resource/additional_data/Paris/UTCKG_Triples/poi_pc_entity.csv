@@ -1,0 +1,15 @@
+entity:ID,name,:LABEL
+government_and_institution,government_and_institution,POI_category
+residential_area,residential_area,POI_category
+education,education,POI_category
+medical_and_health,medical_and_health,POI_category
+public_service,public_service,POI_category
+workplaces,workplaces,POI_category
+shopping,shopping,POI_category
+finance,finance,POI_category
+performance,performance,POI_category
+entertainment_venues,entertainment_venues,POI_category
+parking_area,parking_area,POI_category
+catering ,catering ,POI_category
+transportation,transportation,POI_category
+culture_and_art,culture_and_art,POI_category

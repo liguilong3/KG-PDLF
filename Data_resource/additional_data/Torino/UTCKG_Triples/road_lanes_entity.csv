@@ -1,0 +1,5 @@
+entity:ID,name,:LABEL
+1.0,1.0,Road_lanes
+2.0,2.0,Road_lanes
+3.0,3.0,Road_lanes
+4.0,4.0,Road_lanes

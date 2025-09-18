@@ -1,0 +1,4 @@
+entity:ID,name,:LABEL
+stop,stop,Junction_category
+crossing,crossing,Junction_category
+traffic_signals,traffic_signals,Junction_category

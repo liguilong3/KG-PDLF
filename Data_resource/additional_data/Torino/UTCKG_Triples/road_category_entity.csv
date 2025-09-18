@@ -1,0 +1,8 @@
+entity:ID,name,:LABEL
+tertiary,tertiary,Road_category
+secondary,secondary,Road_category
+other,other,Road_category
+primary_link,primary_link,Road_category
+secondary_link,secondary_link,Road_category
+residential,residential,Road_category
+primary,primary,Road_category
