@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+record_london/
+test_results_london/
